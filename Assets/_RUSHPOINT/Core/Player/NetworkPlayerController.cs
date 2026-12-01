@@ -50,12 +50,10 @@ public class NetworkPlayerController : NetworkBehaviour
     [SerializeField] private GameObject _thirdPersonRoot;
     [SerializeField] private GameObject _soldierCharacterRoot;
 
-    [Header("Cuerpos por Rol")]
     [SerializeField] private GameObject _infantryModel;
     [SerializeField] private GameObject _gunnerModel;
     [SerializeField] private GameObject _medicModel;
 
-    [Header("Cabezas por Rol")]
     [SerializeField] private GameObject _infantryHead;
     [SerializeField] private GameObject _gunnerHead;
     [SerializeField] private GameObject _medicHead;

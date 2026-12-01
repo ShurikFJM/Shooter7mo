@@ -377,7 +377,7 @@ MonoBehaviour:
       recentlyClickedContents: []
     sceneGUID: 7a241e49bcdcf8a419ef451860429469
     sceneName: MainMenu
-    lastSaveTimePrint: 05:47 AM (November 10, 2026)
+    lastSaveTimePrint: 12:22 PM (December 1, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -391,16 +391,16 @@ MonoBehaviour:
     scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 143
-    alreadyCalculatedHeight: 1
+    lastValidTabWidth: 106
+    alreadyCalculatedHeight: 0
     lastKnownHeight: 1
     tabs:
-    - path: '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Canvas_RoleSelecter[0]/ScreenRoot[0]/ToonSoldiers_infantry[0]"}'
+    - path: '{"sceneGUID":"23b3b56b8ea620b4c8e3ef01590d59f3","path":"NetworkPlayer[0]/ThirdPersonModel[0]"}'
       paths: []
-      tabWidth: 140
-      name: ToonSoldiers_infantry
-      icon: {fileID: 7853449062886713960, guid: 0000000000000000d000000000000000, type: 0}
-      shortName: ToonSoldiers_infantry
+      tabWidth: 103
+      name: ThirdPersonModel
+      icon: {fileID: 148978298399363526, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: NetworkPlayer
       filterString: 
       newTab: 0
       scrollPosition: 0
@@ -409,17 +409,17 @@ MonoBehaviour:
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: ToonSoldiers_infantry
+        m_Text: ThirdPersonModel
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "ToonSoldiers_infantry\u200B"
+        m_TextWithWhitespace: "ThirdPersonModel\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
       previewHeight: 150
       debug: 0
       filtering: 0
-      prefab: 0
+      prefab: 1
       multiFoldout: 1
       target: {fileID: 0}
       targets: []
@@ -456,7 +456,7 @@ MonoBehaviour:
         component: {fileID: 0}
         missingComponentID:
           m_rawData: 0
-        foldout: 1
+        foldout: 0
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
@@ -466,48 +466,208 @@ MonoBehaviour:
         component: {fileID: 0}
         missingComponentID:
           m_rawData: 0
-        foldout: 1
+        foldout: 0
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: animator
-        niceComponentName: animator
+        componentName: audiosource
+        niceComponentName: audio source
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: charactercontroller
+        niceComponentName: character controller
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: networkobject
+        niceComponentName: network object
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: networktransform
+        niceComponentName: network transform
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playerinput
+        niceComponentName: player input
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: networkhealth
+        niceComponentName: network health
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: networkplayercontroller
+        niceComponentName: network player controller
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playerteamvisualizer
+        niceComponentName: player team visualizer
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: bombinteractor
+        niceComponentName: bomb interactor
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playerteam
+        niceComponentName: player team
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playerzonedetector
+        niceComponentName: player zone detector
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: weaponinventory
+        niceComponentName: weapon inventory
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playerpingsystem
+        niceComponentName: player ping system
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playermovementaudio
+        niceComponentName: player movement audio
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playerfeedbackui
+        niceComponentName: player feedback ui
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: audiosource
+        niceComponentName: audio source
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: playergrenadethrower
+        niceComponentName: player grenade thrower
       historyPaths:
       - paths:
-        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Canvas_RoleSelecter[0]/ScreenRoot[0]/ToonSoldiers_infantry[0]"}'
-        prefab: 0
+        - '{"sceneGUID":"23b3b56b8ea620b4c8e3ef01590d59f3","path":"NetworkPlayer[0]/ThirdPersonModel[0]"}'
+        prefab: 1
       - paths:
-        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Canvas_RoleSelecter[0]/ScreenRoot[0]/ToonSoldiers_medic[0]"}'
-        prefab: 0
+        - '{"sceneGUID":"23b3b56b8ea620b4c8e3ef01590d59f3","path":"NetworkPlayer[0]"}'
+        prefab: 1
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - 649de373d04f9324385bdf92813c10d6
+      - fc00cc514efdb4e429cdaedb8b70c820
     - assetGUIDs:
-      - 111ae2b5472c6d641b7226df2e4dfa3b
+      - e377f87f3d331114ab83511aa7d527a9
     - assetGUIDs:
-      - a17805d5de8633142bd29acb6ab5bc33
+      - f694c6ad049deb94f8b0f32dc0fd6f65
     - assetGUIDs:
-      - 0e835f20e187c3b4993dc4a1c02748a1
+      - be6e2c102eb0d5a4b9cb24ac34873c3d
     - assetGUIDs:
-      - 8e628a0b5f572d447ba72a8c12ce0c55
+      - 054512a901126b44c918f3a54970af71
     - assetGUIDs:
-      - ff7ea7d317f94dd4bb42604f9516b732
+      - b8b0db661f3c6774c98e83b186484c4b
     - assetGUIDs:
-      - 73de5d6b7216f114389abd14ed6d25c0
+      - 6adcc9bf412cdf145ad7db12f46037e1
     - assetGUIDs:
-      - 0cedb3d19ab05034783553ee1e6a62d9
+      - b841e39b8970843449d518cbcc11ec8f
     - assetGUIDs:
-      - a59670924a782844eba004b28831683c
+      - ff0ba5fe1b0d1dd4fa68fe055770899b
     - assetGUIDs:
-      - 545d3b2e725204543baff55b7304ff68
+      - c85eaa85abf814344ac8e8abc2f97042
     - assetGUIDs:
-      - 93536632a2429584c845e889f0426318
-    targetObject: {fileID: 11400000, guid: 649de373d04f9324385bdf92813c10d6, type: 2}
+      - f9eb2c939cb1f3d4baf331cb5ff78e3b
+    targetObject: {fileID: 8300000, guid: fc00cc514efdb4e429cdaedb8b70c820, type: 3}
     targetObjects: []
-    lastSelectedAsset: Assets/_RUSHPOINT/ScriptableObjects/WeaponData/Minigun.asset
+    lastSelectedAsset: Assets/_RUSHPOINT/Audio/SFX/Voices/Voice Death 004.wav
     lastClickedTab: -1
     previousTab: 0
   - tracker:

@@ -288,10 +288,8 @@ public class LoadingScreen : MonoBehaviour
             bool isTargetScene = _hasTargetSceneLoaded ||
                                  SceneManager.GetActiveScene().name.Equals(TARGET_SCENE_NAME, StringComparison.OrdinalIgnoreCase);
 
-            // Si todavía estamos en la escena anterior esperando roles, no cerrar
             if (!isTargetScene) return;
 
-            // Si ya cargó RUSPOINT pero el jugador/ronda aún no está listo, espera automáticamente
             if (!IsMatchVisuallyReady())
             {
                 StartWaitingUntilMatchReady();
@@ -346,7 +344,6 @@ public class LoadingScreen : MonoBehaviour
                 elapsed += Time.unscaledDeltaTime;
                 float t = Mathf.Clamp01(elapsed / _exitAnimationDuration);
 
-                // Curva táctil con ligero impulso inicial (EaseInBack suave)
                 float c1 = 1.2f;
                 float c3 = c1 + 1f;
                 float eased = Mathf.Clamp01((c3 * t * t * t) - (c1 * t * t));
