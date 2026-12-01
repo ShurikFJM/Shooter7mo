@@ -530,13 +530,35 @@ public class WeaponBase : NetworkBehaviour
                 continue;
             }
 
-            if (hit.collider.isTrigger && hit.collider.GetComponent<Hitbox>() == null)
+            TutorialTargetBridge targetBridge = hit.collider.GetComponentInParent<TutorialTargetBridge>();
+            TutorialTarget tutorialTarget = targetBridge == null ? hit.collider.GetComponentInParent<TutorialTarget>() : null;
+
+            if (hit.collider.isTrigger && hit.collider.GetComponent<Hitbox>() == null && targetBridge == null && tutorialTarget == null)
             {
                 continue;
             }
 
             targetPoint = hit.point;
             hitNormal = hit.normal;
+
+            if (targetBridge != null || tutorialTarget != null)
+            {
+                impactType = SurfaceImpactType.Player;
+                CreatePlayerImpactVisual(hit.point, hit.normal);
+                PlayImpactSound(hit.point, true);
+
+                float tutorialDamage = (weaponData != null && weaponData.damage > 0f) ? weaponData.damage : 25f;
+                if (targetBridge != null)
+                {
+                    targetBridge.ApplyDamage(tutorialDamage);
+                }
+                else
+                {
+                    tutorialTarget.TakeDamage(tutorialDamage);
+                }
+
+                break;
+            }
 
             NetworkHealth victimHealth = hit.collider.GetComponentInParent<NetworkHealth>();
             NetworkObject victimObj = hit.collider.GetComponentInParent<NetworkObject>();

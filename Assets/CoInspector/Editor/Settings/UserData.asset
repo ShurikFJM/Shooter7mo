@@ -334,18 +334,11 @@ MonoBehaviour:
     lastClickedTab: -1
     previousTab: 0
   - tracker:
-      mostClicked:
-      - paths:
-        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Canvas_RoleSelecter[0]/ScreenRoot[0]/ToonSoldiers_infantry[0]"}'
-        count: 11
-        gameObjects:
-        - {fileID: 0}
+      mostClicked: []
       recentlyClicked:
-      - paths:
-        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Canvas_RoleSelecter[0]/ScreenRoot[0]/ToonSoldiers_infantry[0]"}'
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
+        gameObjects: []
       - paths: []
         count: 1
         gameObjects: []
@@ -377,7 +370,7 @@ MonoBehaviour:
       recentlyClickedContents: []
     sceneGUID: 7a241e49bcdcf8a419ef451860429469
     sceneName: MainMenu
-    lastSaveTimePrint: 12:22 PM (December 1, 2026)
+    lastSaveTimePrint: 12:36 PM (December 1, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -391,35 +384,35 @@ MonoBehaviour:
     scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 106
+    lastValidTabWidth: 61
     alreadyCalculatedHeight: 0
-    lastKnownHeight: 1
+    lastKnownHeight: 0
     tabs:
-    - path: '{"sceneGUID":"23b3b56b8ea620b4c8e3ef01590d59f3","path":"NetworkPlayer[0]/ThirdPersonModel[0]"}'
+    - path: 
       paths: []
-      tabWidth: 103
-      name: ThirdPersonModel
-      icon: {fileID: 148978298399363526, guid: 0000000000000000d000000000000000, type: 0}
-      shortName: NetworkPlayer
+      tabWidth: 58
+      name: 
+      icon: {fileID: 0}
+      shortName: New Tab
       filterString: 
-      newTab: 0
+      newTab: 1
       scrollPosition: 0
       isSelected: 0
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: ThirdPersonModel
+        m_Text: New Tab
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "ThirdPersonModel\u200B"
+        m_TextWithWhitespace: "New Tab\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
       previewHeight: 150
       debug: 0
       filtering: 0
-      prefab: 1
+      prefab: 0
       multiFoldout: 1
       target: {fileID: 0}
       targets: []
@@ -451,223 +444,39 @@ MonoBehaviour:
       savePlayModeTransform: 0
       index: 0
       historyPosition: 0
-      componentMaps:
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: transform
-        niceComponentName: transform
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: audiosource
-        niceComponentName: audio source
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: charactercontroller
-        niceComponentName: character controller
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: networkobject
-        niceComponentName: network object
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: networktransform
-        niceComponentName: network transform
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playerinput
-        niceComponentName: player input
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: networkhealth
-        niceComponentName: network health
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: networkplayercontroller
-        niceComponentName: network player controller
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playerteamvisualizer
-        niceComponentName: player team visualizer
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: bombinteractor
-        niceComponentName: bomb interactor
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playerteam
-        niceComponentName: player team
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playerzonedetector
-        niceComponentName: player zone detector
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: weaponinventory
-        niceComponentName: weapon inventory
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playerpingsystem
-        niceComponentName: player ping system
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playermovementaudio
-        niceComponentName: player movement audio
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playerfeedbackui
-        niceComponentName: player feedback ui
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: audiosource
-        niceComponentName: audio source
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 0
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: playergrenadethrower
-        niceComponentName: player grenade thrower
-      historyPaths:
-      - paths:
-        - '{"sceneGUID":"23b3b56b8ea620b4c8e3ef01590d59f3","path":"NetworkPlayer[0]/ThirdPersonModel[0]"}'
-        prefab: 1
-      - paths:
-        - '{"sceneGUID":"23b3b56b8ea620b4c8e3ef01590d59f3","path":"NetworkPlayer[0]"}'
-        prefab: 1
+      componentMaps: []
+      historyPaths: []
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - fc00cc514efdb4e429cdaedb8b70c820
+      - 7a241e49bcdcf8a419ef451860429469
     - assetGUIDs:
-      - e377f87f3d331114ab83511aa7d527a9
+      - ceb845fd9d23ef64293789ad23fdacbc
     - assetGUIDs:
-      - f694c6ad049deb94f8b0f32dc0fd6f65
+      - 9b83c6717e4da584c9314a76959ff82b
     - assetGUIDs:
-      - be6e2c102eb0d5a4b9cb24ac34873c3d
+      - 32e6a2ee81e9430499ae1476767cf0a1
+      - f9d8db005d3ccc441885a71e40538294
+      - f1fcefc61a7dc5c49a8ffec7a7b3f81f
     - assetGUIDs:
-      - 054512a901126b44c918f3a54970af71
+      - 32e6a2ee81e9430499ae1476767cf0a1
     - assetGUIDs:
-      - b8b0db661f3c6774c98e83b186484c4b
+      - f1fcefc61a7dc5c49a8ffec7a7b3f81f
     - assetGUIDs:
-      - 6adcc9bf412cdf145ad7db12f46037e1
+      - 6bacbc2baddf6014299ee8d28bfcf042
     - assetGUIDs:
-      - b841e39b8970843449d518cbcc11ec8f
+      - 61cb1ea860cc2464b870a33b07823cea
     - assetGUIDs:
-      - ff0ba5fe1b0d1dd4fa68fe055770899b
+      - e34e91b7615b6994297891fbb395bbb3
     - assetGUIDs:
-      - c85eaa85abf814344ac8e8abc2f97042
+      - c968eb74b182714418bb039def80ee75
     - assetGUIDs:
-      - f9eb2c939cb1f3d4baf331cb5ff78e3b
-    targetObject: {fileID: 8300000, guid: fc00cc514efdb4e429cdaedb8b70c820, type: 3}
+      - 7d4bc57696068d8409901c49cca44d94
+    targetObject: {fileID: 102900000, guid: 7a241e49bcdcf8a419ef451860429469, type: 3}
     targetObjects: []
-    lastSelectedAsset: Assets/_RUSHPOINT/Audio/SFX/Voices/Voice Death 004.wav
+    lastSelectedAsset: Assets/_RUSHPOINT/Scenes/Lobby/MainMenu.unity
     lastClickedTab: -1
     previousTab: 0
   - tracker:
@@ -1191,13 +1000,21 @@ MonoBehaviour:
     lastClickedTab: -1
     previousTab: 0
   - tracker:
-      mostClicked: []
-      recentlyClicked: []
+      mostClicked:
+      - paths:
+        - 
+        count: 2
+        gameObjects: []
+      recentlyClicked:
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
       mostClickedContents: []
       recentlyClickedContents: []
     sceneGUID: 9b83c6717e4da584c9314a76959ff82b
     sceneName: Tutorial
-    lastSaveTimePrint: 03:59 PM (November 8, 2026)
+    lastSaveTimePrint: 12:32 PM (December 1, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -1211,28 +1028,28 @@ MonoBehaviour:
     scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 0
+    lastValidTabWidth: 98
     alreadyCalculatedHeight: 0
     lastKnownHeight: 0
     tabs:
-    - path: 
+    - path: '{"sceneGUID":"9b83c6717e4da584c9314a76959ff82b","path":"EventSystem[0]"}'
       paths: []
-      tabWidth: 0
-      name: 
-      icon: {fileID: 0}
-      shortName: New Tab
+      tabWidth: 95
+      name: EventSystem
+      icon: {fileID: -4387529911086606607, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: EventSystem
       filterString: 
-      newTab: 1
+      newTab: 0
       scrollPosition: 0
       isSelected: 0
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: 
+        m_Text: EventSystem
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: 
+        m_TextWithWhitespace: "EventSystem\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
@@ -1271,42 +1088,84 @@ MonoBehaviour:
       savePlayModeTransform: 0
       index: 0
       historyPosition: 0
-      componentMaps: []
-      historyPaths: []
+      componentMaps:
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: transform
+        niceComponentName: transform
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: eventsystem
+        niceComponentName: event system
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: inputsystemuiinputmodule
+        niceComponentName: input system ui input module
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: globaluifocusmanager
+        niceComponentName: global ui focus manager
+      historyPaths:
+      - paths:
+        - '{"sceneGUID":"9b83c6717e4da584c9314a76959ff82b","path":"EventSystem[0]"}'
+        prefab: 0
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - a79207f133480694982d208e05ebb2a6
+      - 7a241e49bcdcf8a419ef451860429469
     - assetGUIDs:
-      - 2cc77967f4493434db6646917d83f627
+      - ceb845fd9d23ef64293789ad23fdacbc
     - assetGUIDs:
-      - 15b70d5da3d5adb45a3644f8c23c38c6
+      - 9b83c6717e4da584c9314a76959ff82b
     - assetGUIDs:
-      - 23b3b56b8ea620b4c8e3ef01590d59f3
+      - 32e6a2ee81e9430499ae1476767cf0a1
+      - f9d8db005d3ccc441885a71e40538294
+      - f1fcefc61a7dc5c49a8ffec7a7b3f81f
     - assetGUIDs:
-      - d64bb7e7b0864d14a925f0710d4bdf4c
+      - 32e6a2ee81e9430499ae1476767cf0a1
     - assetGUIDs:
-      - a79207f133480694982d208e05ebb2a6
-      - 2cc77967f4493434db6646917d83f627
-      - 15b70d5da3d5adb45a3644f8c23c38c6
+      - f1fcefc61a7dc5c49a8ffec7a7b3f81f
     - assetGUIDs:
-      - a79207f133480694982d208e05ebb2a6
-      - 2cc77967f4493434db6646917d83f627
+      - 6bacbc2baddf6014299ee8d28bfcf042
     - assetGUIDs:
-      - aa4964a135f1ab54f90b47f1eb0bd514
+      - 61cb1ea860cc2464b870a33b07823cea
     - assetGUIDs:
-      - 1f549c5f9795a3c4bbcfa41777c4a5d4
+      - e34e91b7615b6994297891fbb395bbb3
     - assetGUIDs:
-      - ec65ef32614af2b48a166d1ea704ca4d
+      - c968eb74b182714418bb039def80ee75
     - assetGUIDs:
-      - 0f1b1aa6496075e4e99de9bc32b34045
-    targetObject: {fileID: 2991988490985404437, guid: a79207f133480694982d208e05ebb2a6, type: 3}
+      - 7d4bc57696068d8409901c49cca44d94
+    targetObject: {fileID: 102900000, guid: 7a241e49bcdcf8a419ef451860429469, type: 3}
     targetObjects: []
-    lastSelectedAsset: Assets/_RUSHPOINT/Prefabs/Weapons/Grenades/Frag.prefab
+    lastSelectedAsset: Assets/_RUSHPOINT/Scenes/Lobby/MainMenu.unity
     lastClickedTab: -1
     previousTab: 0
-  tipsShown: 01000000010000000000000000000000010000000100000001000000000000000100000001000000000000000100000000000000000000000000000001000000000000000100000000000000010000000000000000000000000000000000000001000000000000000000000001000000000000000100000001000000000000000100000000000000000000000000000000000000000000000100000001000000000000000000000001000000000000000100000001000000
+  tipsShown: 01000000010000000000000000000000010000000100000001000000010000000100000001000000010000000100000000000000000000000000000001000000000000000100000000000000010000000100000000000000010000000000000001000000000000000100000001000000000000000100000001000000000000000100000000000000000000000000000000000000000000000100000001000000000000000000000001000000000000000100000001000000
   playModeStartScene: {}
   enteringPlayMode: 0
