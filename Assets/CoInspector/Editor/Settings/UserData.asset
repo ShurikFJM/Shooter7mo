@@ -146,10 +146,10 @@ MonoBehaviour:
       recentlyClickedContents: []
     sceneGUID: c000273e43838594b97148ea2cdbee9a
     sceneName: RUSPOINT
-    lastSaveTimePrint: 05:40 AM (November 10, 2026)
+    lastSaveTimePrint: 12:57 PM (December 1, 2026)
     gracePeriod: 3
     activeIndex: 0
-    checkingToLoad: 0
+    checkingToLoad: 1
     assetsCollapsed: 0
     lockedAsset: 0
     maximizedAssetView: 0
@@ -167,7 +167,7 @@ MonoBehaviour:
     - path: '{"sceneGUID":"","path":"Cavas_LoadingScreen[0]"}'
       paths: []
       tabWidth: 0
-      name: Cavas_LoadingScreen
+      name: Canvas_Bomb
       icon: {fileID: 6918890264710435130, guid: 0000000000000000d000000000000000, type: 0}
       shortName: Cavas_LoadingScreen
       filterString: 
@@ -271,6 +271,36 @@ MonoBehaviour:
         hidden: 0
         componentName: loadingscreen
         niceComponentName: loading screen
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: 
+        niceComponentName: 
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: 
+        niceComponentName: 
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: 
+        niceComponentName: 
       historyPaths:
       - paths:
         - '{"sceneGUID":"","path":"Cavas_LoadingScreen[0]"}'
@@ -307,56 +337,108 @@ MonoBehaviour:
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - 23b3b56b8ea620b4c8e3ef01590d59f3
-    - assetGUIDs:
-      - a6fd360511e64274b99ea5110a1c2cd2
-    - assetGUIDs:
-      - 7cfe7f91b1b9ec34d9ae422b379a66c7
-    - assetGUIDs:
-      - 73de5d6b7216f114389abd14ed6d25c0
-    - assetGUIDs:
-      - e34e91b7615b6994297891fbb395bbb3
-    - assetGUIDs:
-      - b15552bcc15eacc48bb7639516c27c77
-    - assetGUIDs:
-      - de6f782cb998f3d41a9e756ef3aad689
-    - assetGUIDs:
-      - e77f4ee8d24674a4bb659b470d5939a4
-    - assetGUIDs:
-      - 4029b0e09f4b2e44380368978a5bc662
+      - 545d3b2e725204543baff55b7304ff68
     - assetGUIDs:
       - a17805d5de8633142bd29acb6ab5bc33
     - assetGUIDs:
-      - cf67fa4ba9d070b4b807409ff16fc2ba
-    targetObject: {fileID: 0}
+      - 0e835f20e187c3b4993dc4a1c02748a1
+    - assetGUIDs:
+      - 8e628a0b5f572d447ba72a8c12ce0c55
+    - assetGUIDs:
+      - 8e628a0b5f572d447ba72a8c12ce0c55
+      - 0e835f20e187c3b4993dc4a1c02748a1
+      - a17805d5de8633142bd29acb6ab5bc33
+      - 545d3b2e725204543baff55b7304ff68
+    - assetGUIDs:
+      - ff7ea7d317f94dd4bb42604f9516b732
+    - assetGUIDs:
+      - 73de5d6b7216f114389abd14ed6d25c0
+    - assetGUIDs:
+      - 4d81d4c9254940a4c9c98bea84f20b2b
+      - f3005f65d6e75364c924de4c8a1a78fd
+      - 7a241e49bcdcf8a419ef451860429469
+      - 0bcfeff086bce4d41929a651ddd7271a
+    - assetGUIDs:
+      - 0bcfeff086bce4d41929a651ddd7271a
+    - assetGUIDs:
+      - 7a241e49bcdcf8a419ef451860429469
+    - assetGUIDs:
+      - ceb845fd9d23ef64293789ad23fdacbc
+    targetObject: {fileID: 1551484714283485593, guid: 545d3b2e725204543baff55b7304ff68, type: 3}
     targetObjects: []
-    lastSelectedAsset: 
+    lastSelectedAsset: Assets/_RUSHPOINT/Prefabs/Weapons/Armas/weapon_submachinegun.prefab
     lastClickedTab: -1
     previousTab: 0
   - tracker:
-      mostClicked: []
+      mostClicked:
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_Search&Destroy[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_Search&Destroy[0]"}'
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_HardPoint[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Waitng[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_HardPoint[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/LineLefDown[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
       recentlyClicked:
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Waitng[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
       - paths: []
         count: 1
         gameObjects: []
-      - paths: []
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/LineLefDown[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_Search&Destroy[0]"}'
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_HardPoint[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_Search&Destroy[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_HardPoint[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
-        count: 1
-        gameObjects: []
+        gameObjects:
+        - {fileID: 0}
       - paths: []
         count: 1
         gameObjects: []
@@ -370,7 +452,7 @@ MonoBehaviour:
       recentlyClickedContents: []
     sceneGUID: 7a241e49bcdcf8a419ef451860429469
     sceneName: MainMenu
-    lastSaveTimePrint: 12:36 PM (December 1, 2026)
+    lastSaveTimePrint: 12:58 PM (December 1, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -384,35 +466,35 @@ MonoBehaviour:
     scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 61
+    lastValidTabWidth: 76
     alreadyCalculatedHeight: 0
-    lastKnownHeight: 0
+    lastKnownHeight: 1
     tabs:
-    - path: 
+    - path: '{"sceneGUID":"545d3b2e725204543baff55b7304ff68","path":"weapon_submachinegun[0]"}'
       paths: []
-      tabWidth: 58
-      name: 
-      icon: {fileID: 0}
-      shortName: New Tab
+      tabWidth: 73
+      name: weapon_submachinegun
+      icon: {fileID: -5093997336329155648, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: FirePoint
       filterString: 
-      newTab: 1
+      newTab: 0
       scrollPosition: 0
-      isSelected: 0
+      isSelected: 1
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: New Tab
+        m_Text: weapon_submachinegun
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "New Tab\u200B"
+        m_TextWithWhitespace: "weapon_submachinegun\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
-      previewHeight: 150
+      previewHeight: 13
       debug: 0
       filtering: 0
-      prefab: 0
+      prefab: 1
       multiFoldout: 1
       target: {fileID: 0}
       targets: []
@@ -444,39 +526,81 @@ MonoBehaviour:
       savePlayModeTransform: 0
       index: 0
       historyPosition: 0
-      componentMaps: []
-      historyPaths: []
+      componentMaps:
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: transform
+        niceComponentName: transform
+      historyPaths:
+      - paths:
+        - '{"sceneGUID":"545d3b2e725204543baff55b7304ff68","path":"weapon_submachinegun[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"545d3b2e725204543baff55b7304ff68","path":"weapon_submachinegun[0]/FirePoint[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Waitng[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_LoadingScreen[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/LineLefDown[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_Search&Destroy[0]"}'
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_HardPoint[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_Search&Destroy[0]"}'
+        prefab: 1
+      - paths:
+        - '{"sceneGUID":"7a241e49bcdcf8a419ef451860429469","path":"Cavas_Menu[0]/Panel_Lobby[0]/Panel_Options_Play[0]/Btn_HardPoint[0]"}'
+        prefab: 1
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
+      - 545d3b2e725204543baff55b7304ff68
+    - assetGUIDs:
+      - a17805d5de8633142bd29acb6ab5bc33
+    - assetGUIDs:
+      - 0e835f20e187c3b4993dc4a1c02748a1
+    - assetGUIDs:
+      - 8e628a0b5f572d447ba72a8c12ce0c55
+    - assetGUIDs:
+      - 8e628a0b5f572d447ba72a8c12ce0c55
+      - 0e835f20e187c3b4993dc4a1c02748a1
+      - a17805d5de8633142bd29acb6ab5bc33
+      - 545d3b2e725204543baff55b7304ff68
+    - assetGUIDs:
+      - ff7ea7d317f94dd4bb42604f9516b732
+    - assetGUIDs:
+      - 73de5d6b7216f114389abd14ed6d25c0
+    - assetGUIDs:
+      - 4d81d4c9254940a4c9c98bea84f20b2b
+      - f3005f65d6e75364c924de4c8a1a78fd
+      - 7a241e49bcdcf8a419ef451860429469
+      - 0bcfeff086bce4d41929a651ddd7271a
+    - assetGUIDs:
+      - 0bcfeff086bce4d41929a651ddd7271a
+    - assetGUIDs:
       - 7a241e49bcdcf8a419ef451860429469
     - assetGUIDs:
       - ceb845fd9d23ef64293789ad23fdacbc
-    - assetGUIDs:
-      - 9b83c6717e4da584c9314a76959ff82b
-    - assetGUIDs:
-      - 32e6a2ee81e9430499ae1476767cf0a1
-      - f9d8db005d3ccc441885a71e40538294
-      - f1fcefc61a7dc5c49a8ffec7a7b3f81f
-    - assetGUIDs:
-      - 32e6a2ee81e9430499ae1476767cf0a1
-    - assetGUIDs:
-      - f1fcefc61a7dc5c49a8ffec7a7b3f81f
-    - assetGUIDs:
-      - 6bacbc2baddf6014299ee8d28bfcf042
-    - assetGUIDs:
-      - 61cb1ea860cc2464b870a33b07823cea
-    - assetGUIDs:
-      - e34e91b7615b6994297891fbb395bbb3
-    - assetGUIDs:
-      - c968eb74b182714418bb039def80ee75
-    - assetGUIDs:
-      - 7d4bc57696068d8409901c49cca44d94
-    targetObject: {fileID: 102900000, guid: 7a241e49bcdcf8a419ef451860429469, type: 3}
+    targetObject: {fileID: 0}
     targetObjects: []
-    lastSelectedAsset: Assets/_RUSHPOINT/Scenes/Lobby/MainMenu.unity
+    lastSelectedAsset: 
     lastClickedTab: -1
     previousTab: 0
   - tracker:
@@ -1166,6 +1290,6 @@ MonoBehaviour:
     lastSelectedAsset: Assets/_RUSHPOINT/Scenes/Lobby/MainMenu.unity
     lastClickedTab: -1
     previousTab: 0
-  tipsShown: 01000000010000000000000000000000010000000100000001000000010000000100000001000000010000000100000000000000000000000000000001000000000000000100000000000000010000000100000000000000010000000000000001000000000000000100000001000000000000000100000001000000000000000100000000000000000000000000000000000000000000000100000001000000000000000000000001000000000000000100000001000000
+  tipsShown: 01000000010000000000000000000000010000000100000001000000010000000100000001000000010000000100000001000000000000000100000001000000000000000100000000000000010000000100000000000000010000000000000001000000010000000100000001000000010000000100000001000000000000000100000000000000000000000000000000000000000000000100000001000000000000000000000001000000000000000100000001000000
   playModeStartScene: {}
   enteringPlayMode: 0
