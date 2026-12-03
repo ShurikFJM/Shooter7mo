@@ -510,8 +510,6 @@ public class RoleSelectScreenUI : MonoBehaviour
 
             if (RoleLobbyManager.Instance != null && RoleLobbyManager.Instance.IsSpawned)
             {
-                // No cerramos la pantalla ni abrimos LoadingScreen todavía;
-                // RoleLobbyManager lo hará para todos al mismo tiempo cuando el último jugador confirme.
                 RoleLobbyManager.Instance.ConfirmRoleSelection(_selectedRole, _assignedTeam);
                 return;
             }

@@ -166,19 +166,19 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 2057
   _audioSource: {fileID: 5338169912959887438}
-  _bounceSound: {fileID: 0}
+  _bounceSound: {fileID: 8300000, guid: a4999efd87ec0a24ab4103ff640b24d3, type: 3}
   _stunRadius: 10
-  _maxStunDuration: 4
+  _stunDuration: 3
   _slowMultiplier: 0.45
-  _sensMultiplier: 0.3
-  _playerMask:
+  _sensitivityMultiplier: 0.4
+  _targetMask:
     serializedVersion: 2
-    m_Bits: 2048
+    m_Bits: 4294967295
   _occlusionMask:
     serializedVersion: 2
     m_Bits: 1
-  _flashVfxPrefab: {fileID: 0}
-  _flashDetonationSound: {fileID: 0}
+  _stunVfxPrefab: {fileID: 0}
+  _stunExplosionSound: {fileID: 8300000, guid: 7ba2bfd8ac9b0e547aca6c0bc23560ef, type: 3}
 --- !u!82 &5338169912959887438
 AudioSource:
   m_ObjectHideFlags: 0
@@ -192,8 +192,8 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
+  m_Volume: 0.5
+  m_Pitch: 3
   Loop: 0
   Mute: 0
   Spatialize: 0

@@ -1,7 +1,6 @@
 using Unity.Netcode;
 using UnityEngine;
 
-[RequireComponent(typeof(NetworkPlayerController))]
 public class PlayerGrenadeThrower : NetworkBehaviour
 {
     [SerializeField] private float _throwForce = 22f;
