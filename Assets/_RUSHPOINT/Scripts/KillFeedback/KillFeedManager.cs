@@ -17,6 +17,7 @@ public class KillFeedManager : NetworkBehaviour
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
     }
+
     public void BroadcastKillServer(ulong killerId, ulong victimId)
     {
         if (!IsServer) return;
@@ -43,18 +44,36 @@ public class KillFeedManager : NetworkBehaviour
             }
         }
 
+        ClientRpcParams clientRpcParams = new ClientRpcParams
+        {
+            Send = new ClientRpcSendParams
+            {
+                TargetClientIds = new ulong[] { victimId }
+            }
+        };
+
         BroadcastKillClientRpc(
-            new FixedString32Bytes(killerName),
-            new FixedString32Bytes(victimName),
+            victimId,
+            new FixedString64Bytes(killerName),
+            new FixedString64Bytes(victimName),
             killerTeam,
-            victimTeam
+            victimTeam,
+            clientRpcParams
         );
     }
 
     [ClientRpc]
-    private void BroadcastKillClientRpc(FixedString32Bytes killerName, FixedString32Bytes victimName, Team killerTeam, Team victimTeam)
+    private void BroadcastKillClientRpc(
+        ulong victimId,
+        FixedString64Bytes killerName,
+        FixedString64Bytes victimName,
+        Team killerTeam,
+        Team victimTeam,
+        ClientRpcParams clientRpcParams = default)
     {
+        if (NetworkManager.LocalClientId != victimId) return;
         if (_killFeedPrefab == null || _killFeedContainer == null) return;
+
         KillFeedEntry entry = Instantiate(_killFeedPrefab, _killFeedContainer);
 
         Color kColor = GetTeamColor(killerTeam);

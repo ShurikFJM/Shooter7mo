@@ -177,7 +177,7 @@ MonoBehaviour:
   _occlusionMask:
     serializedVersion: 2
     m_Bits: 1
-  _stunVfxPrefab: {fileID: 0}
+  _stunVfxPrefab: {fileID: 1590637296967420026, guid: 11f4eb1197dba5e4589670dbdb81c622, type: 3}
   _stunExplosionSound: {fileID: 8300000, guid: 7ba2bfd8ac9b0e547aca6c0bc23560ef, type: 3}
 --- !u!82 &5338169912959887438
 AudioSource:

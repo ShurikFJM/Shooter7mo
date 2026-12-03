@@ -168,7 +168,7 @@ MonoBehaviour:
   _audioSource: {fileID: 1616640157739546201}
   _bounceSound: {fileID: 8300000, guid: a4999efd87ec0a24ab4103ff640b24d3, type: 3}
   _smokeDuration: 14
-  _smokeParticlePrefab: {fileID: 8878461773054378404, guid: 5e4c27ec027324341a9c4d439d0afaa8, type: 3}
+  _smokeParticlePrefab: {fileID: 7684948021111503789, guid: f72736c277e4b424485f9c3a236eb915, type: 3}
   _smokeHissSound: {fileID: 0}
 --- !u!65 &6396242430720217787
 BoxCollider:

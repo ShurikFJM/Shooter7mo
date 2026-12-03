@@ -295,5 +295,5 @@ MonoBehaviour:
   _occlusionMask:
     serializedVersion: 2
     m_Bits: 1
-  _explosionVfxPrefab: {fileID: 0}
+  _explosionVfxPrefab: {fileID: 2553325548486932596, guid: 5435736f57105e84dad13c368c00bb07, type: 3}
   _explosionSound: {fileID: 8300000, guid: 7ba2bfd8ac9b0e547aca6c0bc23560ef, type: 3}
