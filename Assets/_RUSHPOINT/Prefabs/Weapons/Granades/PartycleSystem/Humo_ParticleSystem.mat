@@ -105,7 +105,7 @@ Material:
     - _ClearCoatSmoothness: 0
     - _ColorMode: 3
     - _Cull: 2
-    - _Cutoff: 0.25
+    - _Cutoff: 0.55
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DistortionBlend: 0.5

@@ -4877,7 +4877,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialTarget
   _maxHealth: 50
-  _hitParticles: {fileID: 0}
+  _hitParticles: {fileID: 7462376119955649619, guid: 7d4c64101d93083449fbfb8a4117840d, type: 3}
   _hitSound: {fileID: 8300000, guid: f5977e6221c52ae42b7924d7e464772f, type: 3}
   _destroySound: {fileID: 8300000, guid: eb19af588f9fe0d41aa60160797ee48f, type: 3}
 --- !u!65 &148433205
@@ -7741,8 +7741,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 263171152}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 1119038500}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &263171155
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16717,8 +16718,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 585010122}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 1792140574}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &585010125
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26640,6 +26642,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c2cd5403745811498d5f420cbadf9b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TacticalHUD
+  _combatHudRoot: {fileID: 0}
   _healthText: {fileID: 1213351046}
   _armorText: {fileID: 1047170157}
   _healthSlider: {fileID: 0}
@@ -27110,7 +27113,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialTarget
   _maxHealth: 50
-  _hitParticles: {fileID: 0}
+  _hitParticles: {fileID: 7462376119955649619, guid: 7d4c64101d93083449fbfb8a4117840d, type: 3}
   _hitSound: {fileID: 8300000, guid: f5977e6221c52ae42b7924d7e464772f, type: 3}
   _destroySound: {fileID: 8300000, guid: eb19af588f9fe0d41aa60160797ee48f, type: 3}
 --- !u!65 &912514610
@@ -27254,7 +27257,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialTarget
   _maxHealth: 50
-  _hitParticles: {fileID: 0}
+  _hitParticles: {fileID: 7462376119955649619, guid: 7d4c64101d93083449fbfb8a4117840d, type: 3}
   _hitSound: {fileID: 8300000, guid: f5977e6221c52ae42b7924d7e464772f, type: 3}
   _destroySound: {fileID: 8300000, guid: eb19af588f9fe0d41aa60160797ee48f, type: 3}
 --- !u!65 &916485502
@@ -27342,8 +27345,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 919535039}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 1586392097}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &919535042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30453,6 +30457,7 @@ MonoBehaviour:
   - {fileID: 517872976}
   - {fileID: 863561781}
   - {fileID: 481008318}
+  maxKillsDisplay: 5
   audioSource: {fileID: 0}
   killSound: {fileID: 8300000, guid: 40dbbe2e74431de4889fd7035333cf2f, type: 3}
   headshotKillSound: {fileID: 8300000, guid: 896b56b741a6e8e4a9995cbc943c53d6, type: 3}
@@ -30597,8 +30602,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 1029571067}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 407990758}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &1029571070
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31958,8 +31964,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 1063811010}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 1678997468}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &1063811013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40555,8 +40562,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 1367259564}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 270310677}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &1367259567
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45461,7 +45469,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialTarget
   _maxHealth: 50
-  _hitParticles: {fileID: 0}
+  _hitParticles: {fileID: 7462376119955649619, guid: 7d4c64101d93083449fbfb8a4117840d, type: 3}
   _hitSound: {fileID: 8300000, guid: f5977e6221c52ae42b7924d7e464772f, type: 3}
   _destroySound: {fileID: 8300000, guid: eb19af588f9fe0d41aa60160797ee48f, type: 3}
 --- !u!65 &1557794083
@@ -45719,7 +45727,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialTarget
   _maxHealth: 50
-  _hitParticles: {fileID: 0}
+  _hitParticles: {fileID: 7462376119955649619, guid: 7d4c64101d93083449fbfb8a4117840d, type: 3}
   _hitSound: {fileID: 8300000, guid: f5977e6221c52ae42b7924d7e464772f, type: 3}
   _destroySound: {fileID: 8300000, guid: eb19af588f9fe0d41aa60160797ee48f, type: 3}
 --- !u!65 &1563015761
@@ -47104,8 +47112,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 1605900677}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 2075094149}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &1605900680
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48382,8 +48391,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 1668756927}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 1773070284}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &1668756930
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59061,8 +59071,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 2015293502}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 78921997}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &2015293505
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60990,8 +61001,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbffb4e866f13043ac81b72b9b87bc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIconSlot
-  _diamondRoot: {fileID: 2078696506}
+  _squareRoot: {fileID: 0}
   _skullIcon: {fileID: 560359268}
+  _healthFillImage: {fileID: 0}
 --- !u!114 &2078696509
 MonoBehaviour:
   m_ObjectHideFlags: 0
