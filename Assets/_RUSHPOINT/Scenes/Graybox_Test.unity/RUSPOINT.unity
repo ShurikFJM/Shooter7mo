@@ -95111,7 +95111,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!199 &1739334338
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -122006,6 +122006,10 @@ PrefabInstance:
     - target: {fileID: 8878461773054378404, guid: 5e4c27ec027324341a9c4d439d0afaa8, type: 3}
       propertyPath: m_Name
       value: SmokeCloud_VFX
+      objectReference: {fileID: 0}
+    - target: {fileID: 8878461773054378404, guid: 5e4c27ec027324341a9c4d439d0afaa8, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
